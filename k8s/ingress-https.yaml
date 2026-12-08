@@ -25,8 +25,8 @@ metadata:
     # Redirect HTTP -> HTTPS
     alb.ingress.kubernetes.io/ssl-redirect: '443'
 
-    # ACM certificate for myapp.local
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-south-1:638120274866:certificate/48162af0-2e7b-4ba5-94b2-daeb9003b8c0
+    # ACM certificate for devops-hub.in
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-southeast-2:298521811088:certificate/ecf08dec-0c03-410a-9a5a-05769c25d427
 
     # TLS policy
     alb.ingress.kubernetes.io/ssl-policy: ELBSecurityPolicy-TLS-1-2-2017-01
@@ -41,7 +41,7 @@ spec:
   ingressClassName: alb
 
   rules:
-    - host: myapp.local
+    - host: devops-hub.in
       http:
         paths:
 
